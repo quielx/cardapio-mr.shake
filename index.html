@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alegria em forma de Sorvete</title>
+  <meta name="theme-color" content="#fff4de">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">🍦</span>
+        <span><strong>Alegria</strong><small>em forma de sorvete</small></span>
+      </a>
+      <nav>
+        <a class="active" href="#cardapio">Cardápio</a>
+        <a href="#combos">Especialidades</a>
+        <a href="#entrega">Entrega</a>
+      </nav>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Abrir pedido">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2l2 10h10l2-7H6"/><circle cx="9" cy="19" r="1"/><circle cx="17" cy="19" r="1"/></svg>
+        <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">CARDÁPIO DIGITAL</span>
+          <h1>Alegria em forma<br>de <em>sorvete</em></h1>
+          <p>Escolha seus sabores, monte seu pedido e receba uma porção de felicidade.</p>
+          <a class="primary-button" href="#cardapio">Ver cardápio <span>→</span></a>
+        </div>
+        <div class="hero-art">
+          <span class="orb orb-one"></span>
+          <span class="orb orb-two"></span>
+          <img src="https://qrcgcustomers.s3-eu-west-1.amazonaws.com/account7073760/58042712_1.png?0.5415362249757005" alt="Especialidades gourmet">
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="cardapio">
+      <div class="container">
+        <div class="menu-heading">
+          <div>
+            <span class="eyebrow">ESCOLHA O SEU FAVORITO</span>
+            <h2>Nosso cardápio</h2>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input id="searchInput" type="search" placeholder="Buscar no cardápio">
+          </label>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Categorias do cardápio"></div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="delivery" id="entrega">
+      <div class="container delivery-grid">
+        <article><span>01</span><div><h3>Entrega</h3><p>Receba o seu pedido geladinho.</p></div></article>
+        <article><span>02</span><div><h3>Pagamento</h3><p>PIX, cartão ou pagamento na entrega.</p></div></article>
+        <article><span>03</span><div><h3>Pedido</h3><p>Escolha, confira e finalize com facilidade.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <section class="drawer-panel">
+      <header class="drawer-header">
+        <div><span class="eyebrow">SEU PEDIDO</span><h2>Meu carrinho</h2></div>
+        <button id="closeCart" type="button" aria-label="Fechar">×</button>
+      </header>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-summary" id="cartSummary">
+        <div><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div>
+        <div><span>Entrega</span><strong>R$ 8,90</strong></div>
+        <div class="total"><span>Total</span><strong id="total">R$ 0,00</strong></div>
+        <button id="checkoutButton" type="button" disabled>Continuar para entrega</button>
+      </div>
+      <div class="checkout-form" id="checkoutForm" hidden>
+        <button class="back-button" id="backButton" type="button">← Voltar ao carrinho</button>
+        <h3>Dados de entrega</h3>
+        <label>Nome<input id="customerName" type="text" placeholder="Seu nome"></label>
+        <label>Endereço<input id="customerAddress" type="text" placeholder="Rua, número e complemento"></label>
+        <div class="form-grid"><label>Bairro<input type="text" placeholder="Seu bairro"></label><label>CEP<input type="text" inputmode="numeric" placeholder="00000-000"></label></div>
+        <h3>Forma de pagamento</h3>
+        <div class="payments">
+          <label><input type="radio" name="payment" checked><span>PIX</span></label>
+          <label><input type="radio" name="payment"><span>Cartão</span></label>
+          <label><input type="radio" name="payment"><span>Na entrega</span></label>
+        </div>
+        <button class="finish-button" id="finishButton" type="button">Finalizar pedido</button>
+      </div>
+    </section>
+  </aside>
+  <div class="toast" id="toast">Adicionado ao pedido</div>
+  <script src="script.js"></script>
+</body>
+</html>
