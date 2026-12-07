@@ -4,7 +4,9 @@ Crie um site de cardápio digital moderno, responsivo e fácil de manter para a 
 
 IMPORTANTE:
 - Não invente outro nome de empresa, produtos, sabores, categorias, preços, tamanhos, endereço ou políticas comerciais.
-- Preserve a identidade real apresentada no endereço: “ALEGRIA em forma de SORVETE”, o tema creme e vermelho, as imagens e marcas que aparecem nas artes do cardápio.
+- Preserve a identidade real apresentada no endereço: “ALEGRIA em forma de SORVETE” e a estrutura visual do cardápio.
+- Não use imagens; crie os elementos visuais com tipografia e CSS.
+- Use uma paleta em amarelo e marrom.
 - Use os produtos e nomes encontrados nas artes originais. Se uma informação não estiver legível ou disponível, marque como pendente de confirmação em vez de adivinhar.
 - O site deve organizar os produtos por categorias, permitir busca e oferecer um carrinho com etapa de entrega e opções de pagamento.
 - Não simule uma integração real de pagamento, entrega, WhatsApp ou pedidos. Informe claramente se uma integração for apenas demonstrativa.
@@ -16,7 +18,6 @@ Produtos identificados nas imagens atuais:
 - Supremo Chocolates, Supremo Frutas, Super Sundae e Mix
 - Cascão e Pistache
 - Açaí, Açaí Pop, Açaí na Tigela e Açaí na Taça
-- Açaí no quilo e Sorvete no quilo
 
 Antes de publicar:
 - Confirmar nome comercial oficial, já que a página de referência exibe “ALEGRIA em forma de SORVETE”.
